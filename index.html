@@ -40,9 +40,12 @@
             </form>
 
             <div class="header-acoes">
-                <a href="#endereco" class="acao-item">
-                    <strong>Nossa loja</strong>
-                    <small>Ver endereço</small>
+                <a href="#endereco" class="acao-item acao-loja" aria-label="Nossa loja e endereço">
+                    <span class="acao-loja-icone">📍</span>
+                    <span class="acao-loja-texto">
+                        <strong>Nossa loja</strong>
+                        <small>Ver endereço</small>
+                    </span>
                 </a>
                 <a href="admin.html" class="acao-item">👤 Entrar</a>                
                 <a href="#carrinho" class="carrinho-btn">🛒<span class="badge-carrinho">2</span></a>
@@ -176,6 +179,23 @@
                  </aside>
             </div>
          </section>
+
+         <!-- NOSSA LOJA / ENDEREÇO -->
+        <section id="endereco" class="nossa-loja">
+            <div class="nossa-loja-info">
+                <h2>📍 Visite nossa loja</h2>
+                <p class="loja-endereco"><strong>Rua Phobus, 251</strong> — Santa Bárbara, São Paulo/SP</p>
+                <p class="loja-horario">Segunda a sábado: confirme o horário com a loja · Retirada rápida no balcão</p>
+            </div>
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Tradimix+Supermercado+Rua+Phobus+251+Sao+Paulo+SP"
+                target="_blank"
+                rel="noopener"
+                class="btn-maps"
+            >
+                Abrir no Google Maps →
+            </a>
+        </section>
 
          <!-- RODAPÉ DE DIFERENCIAIS -->
           <footer class="diferenciais">
