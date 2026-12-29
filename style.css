@@ -54,7 +54,21 @@ h1, h2, .logo-nome, .preco-atual {
 .logo {
     text-decoration: none;
     display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-texto {
+    display: flex;
     flex-direction: column;
+}
+
+.logo-img {
+    height: 42px;
+    width: auto;
+    display: block;
+    object-fit: contain;
 }
 
 .logo-sub {
@@ -415,6 +429,14 @@ h1, h2, .logo-nome, .preco-atual {
 .header-top {
   padding: 10px 16px;
   gap: 10px;
+}
+
+.logo-img {
+    height: 32px;
+}
+
+.logo-nome {
+    font-size: 1.3rem;
 }
 }
 
