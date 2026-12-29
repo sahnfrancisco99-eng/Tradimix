@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin | Tradimix Supermercado</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="admin.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>" />
+</head>
+<body>
+
+  <!-- TELA DE LOGIN -->
+  <main id="login-section" class="login-wrapper">
+    <form id="login-form" class="card login-card">
+      <h1>Tradimix <span>Admin</span></h1>
+      <p class="subtitulo">Entre para gerenciar produtos, ofertas e pedidos.</p>
+
+      <label>
+        E-mail
+        <input type="email" name="email" placeholder="admin@tradimix.com" required />
+      </label>
+
+      <label>
+        Senha
+        <input type="password" name="password" placeholder="••••••••" required />
+      </label>
+
+      <button type="submit" class="btn-primario">Entrar no painel</button>
+      <p id="login-msg" class="msg"></p>
+      <a href="index.html" class="link-voltar">← Voltar para a loja</a>
+    </form>
+  </main>
+
+  <!-- PAINEL PROTEGIDO -->
+  <div id="admin-panel" hidden>
+    <header class="admin-header">
+      <div class="container admin-header-inner">
+        <div>
+          <strong>Tradimix Admin</strong>
+          <small id="admin-email"></small>
+        </div>
+        <div class="header-btns">
+          <a href="index.html" class="btn-secundario">Ver loja</a>
+          <button type="button" id="btn-logout" class="btn-secundario">Sair</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container admin-main">
+      <!-- ABAS -->
+      <nav class="tabs">
+        <button type="button" class="tab ativo" data-tab="produtos">Produtos & Ofertas</button>
+        <button type="button" class="tab" data-tab="pedidos">Pedidos</button>
+      </nav>
+
+      <!-- ABA: PRODUTOS -->
+      <section id="tab-produtos" class="tab-panel">
+        <form id="produto-form" class="card produto-form">
+          <h2 id="form-titulo">Cadastrar novo produto</h2>
+
+          <div class="grid-2">
+            <label>
+              Nome *
+              <input type="text" name="name" placeholder="Ex: Banana Nanica" required />
+            </label>
+
+            <label>
+              Categoria *
+              <select name="category_id" id="categoria-select" required></select>
+            </label>
+
+            <label>
+              Unidade *
+              <input type="text" name="unit" placeholder="Ex: 1 kg, 500 g, 1L" required />
+            </label>
+
+            <label>
+              Preço normal (R$) *
+              <input type="number" name="price" step="0.01" min="0" placeholder="5.49" required />
+            </label>
+
+            <label>
+              Preço promocional (opcional)
+              <input type="number" name="promotional_price" step="0.01" min="0" placeholder="4.29" />
+            </label>
+
+            <label>
+              Validade da oferta
+              <input type="date" name="end_date" />
+            </label>
+          </div>
+
+          <label>
+            Foto do produto (PNG, JPG ou WebP)
+            <input type="file" name="image_file" accept="image/*" />
+          </label>
+
+          <label class="checkbox-row">
+            <input type="checkbox" name="available" checked />
+            Produto disponível na loja
+          </label>
+
+          <div class="form-acoes">
+            <button type="submit" class="btn-primario" id="btn-salvar-produto">Salvar produto</button>
+            <button type="button" class="btn-secundario" id="btn-cancelar-edicao" hidden>Cancelar edição</button>
+          </div>
+          <p id="produto-msg" class="msg"></p>
+        </form>
+
+        <div class="card">
+          <h2>Produtos cadastrados</h2>
+          <div id="produtos-lista" class="lista"></div>
+        </div>
+      </section>
+
+      <!-- ABA: PEDIDOS -->
+      <section id="tab-pedidos" class="tab-panel" hidden>
+        <div class="card">
+          <div class="secao-topo">
+            <h2>Pedidos recebidos</h2>
+            <button type="button" id="btn-recarregar-pedidos" class="btn-secundario">Atualizar</button>
+          </div>
+          <div id="pedidos-lista" class="lista"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

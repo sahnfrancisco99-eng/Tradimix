@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradimix Supermercado | O prazer de comprar bem!</title>
+
+    <!--Fontes do Google-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-top">
+            <a href="#" class="logo">
+                <span class="logo-nome">Tradimix</span>
+                <span class="logo-sub">SUPERMERCADO</span>
+            </a>
+
+            <form class="busca-form" role="search">
+                <input
+                type="search"
+                placeholder="Buscar produtos, marcas ou categorias..."
+                aria-label="Buscar produtos"
+                />
+                <button type="submit">🔍</button>
+            </form>
+
+            <div class="header-acoes">
+                <a href="#endereco" class="acao-item">
+                    <strong>Nossa loja</strong>
+                    <small>Ver endereço</small>
+                </a>
+                <a href="admin.html" class="acao-item">👤 Entrar</a>                
+                <a href="#carrinho" class="carrinho-btn">🛒<span class="badge-carrinho">2</span></a>
+                </div>
+        </div>
+
+        <nav class="navbar-categorias" aria-label="Categorias principais">
+            <div class="container">
+                <ul>
+                    <li><a href="#">☰ Todas as categorias</a></li>
+                    <li><a href="#ofertas"> Ofertas</a></li>
+                    <li><a href="#hortifruti"> Hortifruti</a></li>
+                    <li><a href="#acougue"> Açougue</a></li>
+                    <li><a href="#padaria"> Padaria</a></li>
+                    <li><a href="#limpeza"> Limpeza</a></li>
+                    <li><a href="#bebidas"> Bebidas</a></li>
+                    <li><a href="#mercearia"> Mercearia</a></li>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container">
+
+        <!--Conteúdo Principal-->
+        <section class="hero">
+            <div class="hero-texto">
+                <h1>Ofertas <span>da Semana</span></h1>
+                <p>Variedade, qualidade e economia perto de você!</p>
+                <a href="#ofertas" class="btn-amarelo">Ver Ofertas</a>
+            </div>
+            <div class="hero-imagem">
+                <img src="img/cesta.png" alt="Cesta de compras com frutas legumes e pão">
+            </div>
+        </section>
+
+        <!-- ATALHOS DE CATEGORIAS -->
+        <section class="categorias" aria-label="Navegar por categorias">
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">🍎</div>
+                <span>Hortifrúti</span>
+            </a>
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">🍞</div>
+                <span>Padaria</span>
+            </a>
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">🥩</div>
+                <span>Açougue</span>
+            </a>
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">🥤</div>
+                <span>Bebidas</span>
+            </a>
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">🧼</div>
+                <span>Limpeza</span>
+            </a>
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">🧻</div>
+                <span>Higiene</span>
+            </a>
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">🥫</div>
+                <span>Mercearia</span>
+            </a>
+            <a href="#" class="categoria-card">
+                <div class="categoria-icone">⊞</div>
+                <span>Ver todas</span>
+            </a>
+        </section>
+
+        <!-- VITRINE DE OFERTAS -->
+         <section id="ofertas" class="ofertas">
+            <div class="secao-topo">
+                <h2>Ofertas da Semana</h2>
+                <a href="#" class="link-ver-todas">Ver todas</a>
+            </div>
+
+            <div class="vitrine-grid">
+                <!-- Produto 1 -->
+                 <article class="produto-card">
+                    <span class="badge-desconto">-22%</span>
+                    <img src="img/leite.png" alt="Leite Italac 1L Integral" />
+                    <h3>Leite Italac</h3>
+                    <p class="produto-peso">1L (Integral)</p>
+                    <p class="preco-antigo">R$ 5,49</p>
+                    <p class="preco-atual">R$ 4,29</p>
+                    <button type="button" class="btn-adicionar">Adicionar ao Carrinho</button>
+                 </article>
+
+                 <!-- Produto 2 -->
+                  <article class="produto-card">
+                    <span class="badge-desconto">-18%</span>
+                    <img src="img/cafe.png" alt="Café Pilão 500g" />
+                    <h3>Café Pilão</h3>
+                    <p class="produto-peso">500g</p>
+                    <p class="preco-antigo">R$ 24,98</p>
+                    <p class="preco-atual">R$ 20,49</p>
+                    <button type="button" class="btn-adicionar">Adicionar ao Carrinho</button>
+                 </article>
+
+                 <!-- Produto 3 -->
+                 <article class="produto-card">
+                    <span class="badge-desconto">-16%</span>
+                    <img src="img/feijao.png" alt="Feijão Camil 1kg" />
+                    <h3>Feijão Camil</h3>
+                    <p class="produto-peso">1 kg</p>
+                    <p class="preco-antigo">R$ 8,49</p>
+                    <p class="preco-atual">R$ 7,15</p>
+                    <button type="button" class="btn-adicionar">Adicionar ao Carrinho</button>
+                 </article>
+
+                 <!-- Produto 4 -->
+                 <article class="produto-card">
+                    <span class="badge-desconto">-20%</span>
+                    <img src="img/arroz.png" alt="Arroz Tio João 5kg" />
+                    <h3>Arroz Tio João</h3>
+                    <p class="produto-peso">5 kg</p>
+                    <p class="preco-antigo">R$ 29,90</p>
+                    <p class="preco-atual">R$ 23,90</p>
+                    <button type="button" class="btn-adicionar">Adicionar ao Carrinho</button>
+                 </article>
+
+                 <aside class="card-retirada">
+                    <div class="icone-retirada">🛒</div>
+                    <h3>Sua compra, do seu jeito!</h3>
+                    <p>Monte seu carrinho e retire na loja.</p>
+                    <a href="#como-funciona" class="btn-branco">Saiba mais →</a>
+                 </aside>
+            </div>
+         </section>
+
+         <!-- RODAPÉ DE DIFERENCIAIS -->
+          <footer class="diferenciais">
+            <div class="container diferenciais-grid">
+                <div>✅ Compra segura</div>
+                <div>⚡ Atendimento rápido</div>
+                <div>🏪 Retire na loja</div>
+                <div>💚 Sempre com você</div>
+            </div>
+          </footer>
+
+          <!-- MENU INFERIOR (APENAS CELULAR) -->
+           <nav class="bottom-nav" aria-label="Navegação mobile">
+            <a href="#" class="ativo">🏠 <span>Início</span></a>
+            <a href="#">⊞<span>Categorias</span></a>
+            <a href="#ofertas">🏷️<span>Ofertas</span></a>
+            <a href="#">👤<span>Conta</span></a>
+           </nav>
+    </main>
+    <!-- MODAL / PAINEL DO CARRINHO -->
+<div id="carrinho-modal" class="carrinho-modal" hidden>
+  <div class="carrinho-overlay" data-fechar-carrinho></div>
+  <aside class="carrinho-drawer" role="dialog" aria-modal="true" aria-label="Seu carrinho">
+    <div class="carrinho-topo">
+      <h2>Seu carrinho</h2>
+      <button type="button" class="btn-fechar" data-fechar-carrinho aria-label="Fechar carrinho">✕</button>
+    </div>
+
+    <div id="carrinho-itens" class="carrinho-itens"></div>
+
+    <div class="carrinho-resumo">
+      <span>Total estimado</span>
+      <strong id="carrinho-total">R$ 0,00</strong>
+    </div>
+
+    <form id="checkout-form" class="checkout-form">
+      <input type="text" name="nome" placeholder="Seu nome *" required />
+      <input type="tel" name="telefone" placeholder="Seu WhatsApp *" required />
+
+      <select name="tipo">
+        <option value="retirada">Retirar na loja</option>
+        <option value="entrega">Entrega (consultar taxa)</option>
+      </select>
+
+      <textarea name="observacoes" rows="2" placeholder="Observações (ex: ponto do pão, horário)"></textarea>
+
+      <button type="submit" class="btn-finalizar">Enviar pedido pelo WhatsApp</button>
+      <p id="checkout-msg" class="checkout-msg"></p>
+    </form>
+  </aside>
+</div>
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="js/carrinho.js"></script>
+</body>
+</html>

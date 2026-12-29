@@ -1,0 +1,289 @@
+:root {
+  --verde: #145A32;
+  --verde-escuro: #0d3b21;
+  --amarelo: #FACC15;
+  --vermelho: #DC2626;
+  --cinza: #F3F4F6;
+  --borda: #E5E7EB;
+  --texto: #111827;
+  --suave: #6B7280;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  background: var(--cinza);
+  color: var(--texto);
+}
+
+h1, h2, strong {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #FFF;
+  border: 1px solid var(--borda);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Login */
+.login-wrapper {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.login-card {
+  width: min(400px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-card h1 span {
+  color: var(--verde);
+}
+
+.subtitulo {
+  color: var(--suave);
+  font-size: 0.9rem;
+}
+
+.link-voltar {
+  color: var(--verde);
+  text-decoration: none;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Header */
+.admin-header {
+  background: var(--verde);
+  color: #FFF;
+  padding: 14px 0;
+}
+
+.admin-header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-header small {
+  display: block;
+  opacity: 0.85;
+  font-size: 0.8rem;
+}
+
+.header-btns {
+  display: flex;
+  gap: 8px;
+}
+
+/* Abas */
+.admin-main {
+  padding: 24px 16px 40px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  border: 1px solid var(--borda);
+  background: #FFF;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab.ativo {
+  background: var(--verde);
+  color: #FFF;
+  border-color: var(--verde);
+}
+
+/* Formulários */
+.produto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select {
+  padding: 10px 12px;
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: #FFF;
+}
+
+.checkbox-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.form-acoes {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-primario {
+  background: var(--verde);
+  color: #FFF;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-primario:hover {
+  background: var(--verde-escuro);
+}
+
+.btn-secundario {
+  background: #FFF;
+  color: var(--texto);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.btn-perigo {
+  background: #FEE2E2;
+  color: var(--vermelho);
+  border: 1px solid #FECACA;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.msg {
+  font-size: 0.85rem;
+  min-height: 1.2em;
+}
+
+/* Listas */
+.secao-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.item-row {
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.item-info img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background: var(--cinza);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.item-info small {
+  display: block;
+  color: var(--suave);
+}
+
+.badge-oferta {
+  color: var(--verde);
+  font-weight: 700;
+}
+
+.badge-pausado {
+  color: var(--vermelho);
+  font-weight: 700;
+}
+
+.item-acoes {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.pedido-itens {
+  margin: 8px 0 0 18px;
+  font-size: 0.88rem;
+  color: var(--texto);
+}
+
+@media (max-width: 640px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
