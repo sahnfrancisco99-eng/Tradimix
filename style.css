@@ -647,6 +647,10 @@ h1, h2, .logo-nome, .preco-atual {
   .categoria-card {
     font-size: 0.75rem;
   }
+
+  .logo-img {
+  height: 34px;
+}
 }
 
 /* Telas muito baixas (ex.: celular deitado ou teclado aberto) */
@@ -659,4 +663,11 @@ h1, h2, .logo-nome, .preco-atual {
     flex: none;
     overflow-y: visible;
   }
+}
+
+.logo-img {
+  height: 44px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
